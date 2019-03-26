@@ -1,5 +1,7 @@
 #!/usr/bin/env python
 
+import utils.transport
+import utils.session
 import sys
 import math
 import xml.etree.ElementTree as et
