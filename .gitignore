@@ -21,7 +21,6 @@
 .ipynb_checkpoints
 .tags
 .cache/
-.vscode/
 
 # Compiled source #
 ###################
@@ -118,3 +117,5 @@ doc/build/html/index.html
 doc/tmp.sv
 env/
 doc/source/savefig/
+config.bat
+node_modules
